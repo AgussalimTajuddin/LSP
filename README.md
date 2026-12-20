@@ -101,6 +101,19 @@ Fungsi POST:
 | `/pendaftaran` | Membuat dokumen pendaftar Firestore |
 | `/lacak-status` | Mencari pendaftar berdasarkan NISN atau nomor registrasi |
 
+## Dashboard Administrator
+
+Panel admin tersedia melalui `/admin/login`. Dashboard memuat jumlah pendaftar, jumlah berkas yang perlu diverifikasi, daftar pendaftar berhalaman, dan form untuk memperbarui status yang langsung tersimpan di Firestore serta terlihat pada pelacakan asesi.
+
+Siapkan database lokal lalu buat akun administrator dari terminal:
+
+```powershell
+php artisan migrate
+php artisan admin:create
+```
+
+Perintah `admin:create` meminta nama, email, serta password minimal 12 karakter secara interaktif. Pendaftaran admin publik tidak tersedia; akun non-admin tidak dapat masuk ke panel. Status yang tersedia: Berkas diajukan, Sedang diverifikasi, Menunggu jadwal asesmen, Asesmen dijadwalkan, Asesmen selesai, Kompeten, Belum kompeten, dan Sertifikat diterbitkan.
+
 Controller:
 
 ```text
@@ -180,16 +193,17 @@ Sudah selesai:
 - Checklist interaktif
 - Tab layanan
 - Navigasi responsif
+- Dashboard admin dengan autentikasi dan pembatasan akses
+- Daftar pendaftar, ringkasan statistik, dan pembaruan status Firestore
 
 Belum final:
 
-- Dashboard/admin untuk mengubah status asesmen
 - Upload berkas FR-APL dan dokumen pendukung
 - Pembuatan kartu registrasi PDF
 - Unduhan formulir resmi yang sebenarnya
 - Penjadwalan asesmen yang dapat dikelola admin
 - Perbaikan visual berkelanjutan pada bagian profile dan service cards
-- Rule Firestore produksi yang ketat
+- Rule Firestore dan IAM produksi yang ketat
 - Deployment ke server/domain
 
 ## Konfigurasi Sebelum Deployment
