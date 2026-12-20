@@ -39,6 +39,122 @@
   .hero h1{font-size:clamp(32px,2.5vw,36px);line-height:1.08;max-width:740px}
   @media(max-width:980px){.hero h1{font-size:clamp(32px,3.5vw,36px)}}
   @media(max-width:640px){.hero h1{font-size:clamp(19.2px,5.36vw,20.8px);line-height:1.12}.hero p{font-size:11.2px;line-height:1.65}}
+  .profile-section{background:radial-gradient(ellipse at 8% 30%,rgba(29,106,118,.34),transparent 36%),radial-gradient(ellipse at 92% 78%,rgba(223,185,93,.13),transparent 30%),linear-gradient(135deg,#07182d 0%,#0b2947 56%,#124c5a 100%);padding-bottom:96px}
+  .profile-section-head{max-width:760px;margin:0 auto 38px}
+  .profile-section-head .kicker{width:fit-content;display:inline-flex;padding:8px 13px;border:1px solid rgba(223,185,93,.34);border-radius:999px;background:rgba(255,255,255,.07);color:#f0d47a;font-size:10px;letter-spacing:.14em}
+  .profile-section-head h2{margin:16px 0 12px;color:#fff;font-size:clamp(32px,3vw,42px);letter-spacing:-.035em;line-height:1.12}
+  .profile-section-head p{max-width:650px;margin:0 auto;color:#c4d5de;font-size:15px;line-height:1.75;text-align:center}
+  .profile-columns{gap:22px}
+  .scope-card,.organization-card{min-width:0;padding:28px;border:1px solid rgba(255,255,255,.72);border-radius:22px;background:linear-gradient(145deg,#fff 0%,#f8fbfc 100%);box-shadow:0 22px 55px rgba(2,15,34,.22);color:var(--ink)}
+  .profile-card-heading{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+  .profile-card-icon{display:grid;place-items:center;width:50px;height:50px;flex:none;border:1px solid #d5e9e7;border-radius:16px;background:linear-gradient(145deg,#e9f5f3,#f7fbfa);color:var(--teal)}
+  .profile-card-kicker{display:block;margin-bottom:5px;color:var(--teal);font-size:9px;font-weight:800;letter-spacing:.15em}
+  .profile-card-heading h3{margin:0;color:var(--navy);font:800 21px/1.2 "Manrope",sans-serif;text-align:left}
+  .scope-grid{margin:0;gap:12px}
+  .scope-item{display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto auto;align-content:start;column-gap:12px;row-gap:4px;min-width:0;padding:15px;border:1px solid #e5edef;border-radius:15px;background:linear-gradient(145deg,#fff,#f8fbfb);text-align:left;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+  .scope-item:hover{transform:translateY(-3px);border-color:#b9d8d5;box-shadow:0 10px 24px rgba(17,67,78,.08)}
+  .scope-item i{grid-column:1;grid-row:1/3;display:grid;place-items:center;width:40px;height:40px;margin:0;border:1px solid #d7eae7;border-radius:12px;background:#edf7f5;color:var(--teal)}
+  .scope-item strong{grid-column:2;grid-row:1;align-self:end;margin:0;color:var(--navy);font-size:12px;line-height:1.35}
+  .scope-item p{grid-column:2;grid-row:2;margin:0;color:#6b7b88;font-size:11px;line-height:1.5}
+  .organization-card{padding:28px}
+  .org-head{padding:18px 20px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:linear-gradient(120deg,#0b2947,#15596a);text-align:left}
+  .org-role{display:block;color:#6b7c8a;font-size:10px;font-weight:700;letter-spacing:.03em}
+  .org-head .org-role{color:#c8dce2}
+  .org-head strong{margin-top:7px;color:white;font:700 16px/1.35 "Manrope",sans-serif}
+  .org-branch{max-width:none;margin:12px 0 0;padding:15px 18px;border:1px solid #dcebe9;border-radius:14px;background:#f0f7f6;text-align:left}
+  .org-branch strong{display:block;margin-top:4px;color:var(--navy);font:800 14px/1.4 "Manrope",sans-serif}
+  .org-grid{gap:10px;margin-top:10px}
+  .org-grid div{padding:13px 14px;border:1px solid #e6edef;border-radius:13px;background:#fff;text-align:left}
+  .org-grid strong{margin-bottom:5px;color:var(--navy);font-size:11px;line-height:1.4}
+  .org-grid span{display:block;color:#6b7b88;font-size:10px;line-height:1.45}
+  .institution-info-card{margin-top:22px;border:1px solid rgba(255,255,255,.76);border-radius:22px;background:#fff;box-shadow:0 24px 60px rgba(2,15,34,.2)}
+  .institution-info-tabs{gap:6px;padding:9px;border-bottom:1px solid #e3ebed;background:#f2f6f7}
+  .institution-info-tab{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:13px;color:#536879;font-size:14px;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+  .institution-info-tab:hover{background:#e5efef;color:var(--navy)}
+  .institution-info-tab.is-active{background:linear-gradient(120deg,#0b2947,#15596a);color:#fff;box-shadow:0 7px 18px rgba(11,41,71,.18)}
+  .institution-info-content{padding:30px clamp(18px,4vw,42px) 36px}
+  .vision-statement{position:relative;overflow:hidden;padding:28px 32px;border:1px solid #d8e9e7;border-radius:18px;background:linear-gradient(130deg,#f1f8f7,#f4f7fc);text-align:left}
+  .vision-statement:after{position:absolute;right:18px;bottom:-50px;color:rgba(29,106,118,.08);content:"“";font:800 190px/1 "Manrope",sans-serif;pointer-events:none}
+  .vision-statement strong{position:relative;z-index:1;color:var(--teal);font-size:10px;letter-spacing:.13em}
+  .vision-statement p{position:relative;z-index:1;max-width:840px;margin:12px 0 0;color:var(--navy);font-size:clamp(20px,2.3vw,27px);line-height:1.45}
+  .mission-content{margin-top:26px}
+  .mission-content h3{margin:0 0 13px;color:var(--navy);font:800 13px/1.4 "Manrope",sans-serif;letter-spacing:.1em}
+  .mission-content ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:none}
+  .mission-content li{display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0;padding:18px;border:1px solid #e3ebed;border-radius:15px;background:#fff;box-shadow:0 8px 22px rgba(14,48,68,.05);font-size:13px;line-height:1.6}
+  .mission-content li svg{width:34px;height:34px;margin:0;padding:7px;border-radius:11px;background:#edf7f5;color:var(--teal)}
+  .institution-info-title{color:var(--navy)}
+  .institution-info-title svg{color:var(--teal)}
+  .conflict-notice{border-color:#f0d98f;background:#fff9e9}
+  .services-section{padding:86px 0 100px;background:linear-gradient(180deg,#fff 0%,#f5f8f9 100%)}
+  .services-section .services-head{align-items:flex-end;gap:36px;margin-bottom:30px}
+  .services-head .kicker{color:var(--teal);font-size:10px;letter-spacing:.14em}
+  .services-section .services-head h2{max-width:600px;margin:10px 0 0;color:var(--navy);font-size:clamp(30px,3.2vw,42px);letter-spacing:-.035em;line-height:1.12}
+  .services-intro{display:flex;align-items:center;justify-content:flex-end;gap:22px;max-width:500px}
+  .services-intro p{max-width:310px;margin:0;color:#6c7d89;font-size:13px;line-height:1.65}
+  .services-section .section-head .section-link{display:inline-flex;align-items:center;gap:7px;color:var(--teal);font-size:12px;font-weight:800}
+  .services-section .section-head .section-link:hover{color:var(--navy)}
+  .services-section .feature-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+  .services-section .feature{grid-column:span 2;display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:220px;padding:24px;border:1px solid #e3ebed;border-radius:20px;background:linear-gradient(150deg,#fff 0%,#f9fbfc 100%);box-shadow:0 12px 30px rgba(14,48,68,.06);overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+  .services-section .feature:before{position:absolute;top:0;left:24px;width:42px;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--teal),var(--gold));content:""}
+  .services-section .feature:after{position:absolute;top:-50px;right:-55px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,rgba(142,203,203,.16),transparent 70%);content:"";pointer-events:none}
+  .services-section .feature:hover{transform:translateY(-5px);border-color:#b8d7d4;box-shadow:0 20px 38px rgba(14,48,68,.12)}
+  .services-section .feature:focus-visible{outline:3px solid rgba(29,106,118,.35);outline-offset:3px}
+  .feature-index{position:absolute;top:20px;right:20px;padding:5px 9px;border:1px solid #e7eeee;border-radius:999px;background:#f6faf9;color:#81919c;font-size:10px;font-weight:800;letter-spacing:.08em}
+  .services-section .feature-icon{position:relative;z-index:1;display:grid;place-items:center;width:50px;height:50px;margin-bottom:23px;border:1px solid #d9eae8;border-radius:15px;background:#edf7f5;color:var(--teal)}
+  .services-section .feature h3{margin:0 30px 9px 0;color:var(--navy);font:800 17px/1.3 "Manrope",sans-serif}
+  .services-section .feature p{max-width:34ch;margin:0;color:#6c7d89;font-size:12px;line-height:1.65}
+  .services-section .feature-arrow{right:20px;bottom:20px;left:auto;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#edf4f5;color:var(--navy);transition:transform .2s ease,background .2s ease,color .2s ease}
+  .services-section .feature:hover .feature-arrow{transform:translateX(3px);background:var(--navy);color:#fff}
+  @media(max-width:980px){
+    .mission-content ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .mission-content li:last-child{grid-column:1/-1}
+    .services-section .services-head{align-items:flex-start;gap:18px}
+    .services-intro{align-items:flex-start;flex-direction:column;gap:12px}
+    .services-section .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .services-section .feature{grid-column:auto}
+  }
+  @media(max-width:640px){
+    .profile-section{padding-bottom:68px}
+    .profile-section-head{margin-bottom:26px}
+    .profile-section-head h2{font-size:clamp(28px,7vw,34px)}
+    .profile-section-head p{font-size:13px}
+    .profile-columns{gap:14px}
+    .scope-card,.organization-card{padding:20px;border-radius:18px}
+    .profile-card-heading{gap:11px;margin-bottom:17px}
+    .profile-card-icon{width:44px;height:44px;border-radius:14px}
+    .profile-card-heading h3{font-size:18px}
+    .scope-grid{grid-template-columns:1fr;gap:9px}
+    .scope-item{padding:13px}
+    .org-head{padding:16px}
+    .org-head strong{font-size:14px}
+    .institution-info-card{margin-top:15px;border-radius:18px}
+    .institution-info-tabs{gap:3px;padding:6px}
+    .institution-info-tab{min-height:48px;padding:8px 5px;font-size:11px}
+    .institution-info-content{padding:18px 14px 22px}
+    .vision-statement{padding:21px 19px}
+    .vision-statement p{font-size:20px}
+    .vision-statement:after{right:2px;font-size:150px}
+    .mission-content{margin-top:20px}
+    .mission-content ul{grid-template-columns:1fr;gap:9px}
+    .mission-content li{flex-direction:row;align-items:flex-start;padding:14px;font-size:12px}
+    .mission-content li:last-child{grid-column:auto}
+    .mission-content li svg{width:30px;height:30px;flex:none}
+    .services-section{padding:62px 0 72px}
+    .services-section .services-head{display:grid;gap:14px;margin-bottom:22px}
+    .services-section .services-head h2{font-size:clamp(27px,7vw,34px)}
+    .services-intro{gap:10px}
+    .services-intro p{font-size:12px}
+    .services-section .feature-grid{grid-template-columns:1fr;gap:11px}
+    .services-section .feature{min-height:190px;padding:21px;border-radius:17px}
+    .services-section .feature-icon{width:46px;height:46px;margin-bottom:18px}
+  }
+  @media(max-width:420px){
+    .org-grid{grid-template-columns:1fr}
+    .institution-info-tab{font-size:10px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .scope-item,.services-section .feature,.services-section .feature-arrow{transition:none}
+  }
 </style>
 @endsection
 @section('content')
@@ -76,13 +192,16 @@
 <section class="profile-section">
   <div class="container">
     <div class="profile-section-head">
-      <div class="kicker">LEMBAGA SERTIFIKASI PROFESI</div>
-      <h2>Profil, Kebijakan Mutu & Struktur Organisasi</h2>
-      <p>LSP-P1 SMKN 2 Kolaka didirikan oleh satuan pendidikan untuk menyelenggarakan uji kompetensi dan menerbitkan sertifikat kompetensi bagi peserta didik.</p>
+      <div class="kicker">PROFIL LEMBAGA</div>
+      <h2>Mengenal LSP-P1 SMKN 2 Kolaka</h2>
+      <p>Ruang lingkup, struktur, visi-misi, dan komitmen mutu lembaga sertifikasi kami.</p>
     </div>
     <div class="profile-columns">
       <div class="scope-card">
-        <h3>Tugas, Wewenang & Ruang Lingkup LSP-P1</h3>
+        <div class="profile-card-heading">
+          <div class="profile-card-icon"><i data-lucide="shield-check" width="21"></i></div>
+          <div><span class="profile-card-kicker">RUANG LINGKUP</span><h3>Tugas & Wewenang</h3></div>
+        </div>
         <div class="scope-grid">
           <div class="scope-item"><i data-lucide="clipboard-check" width="17"></i><strong>Pelaksana Uji Kompetensi</strong><p>Menyusun MUK dan melaksanakan asesmen secara objektif.</p></div>
           <div class="scope-item"><i data-lucide="warehouse" width="17"></i><strong>Verifikasi Tempat Uji</strong><p>Memverifikasi dan menetapkan laboratorium/bengkel sebagai TUK.</p></div>
@@ -91,14 +210,17 @@
         </div>
       </div>
       <div class="organization-card">
-        <h3>Struktur Organisasi</h3>
-        <div class="org-head">Ketua Dewan Pengarah<strong>Mustari Muhammad, S.Pd., MM</strong></div>
-        <div class="org-branch"><strong>Ketua LSP-P1</strong><span>Sufah Koduku, S.Pd.</span></div>
+        <div class="profile-card-heading">
+          <div class="profile-card-icon"><i data-lucide="network" width="21"></i></div>
+          <div><span class="profile-card-kicker">TATA KELOLA</span><h3>Struktur Organisasi</h3></div>
+        </div>
+        <div class="org-head"><span class="org-role">Ketua Dewan Pengarah</span><strong>Mustari Muhammad, S.Pd., MM</strong></div>
+        <div class="org-branch"><span class="org-role">Ketua LSP-P1</span><strong>Sufah Koduku, S.Pd.</strong></div>
         <div class="org-grid">
-          <div><strong>Manager Mutu</strong><br>Muh. Awal, S.Pd.</div>
-          <div><strong>Manager Sertifikasi</strong><br>Darius Barung Galugu, S.Pd.</div>
-          <div><strong>Manager Administrasi</strong><br>Kabul Rachmad, S.Pd.</div>
-          <div><strong>Komite Skema</strong><br>Tim TSM</div>
+          <div><strong>Manager Mutu</strong><span>Muh. Awal, S.Pd.</span></div>
+          <div><strong>Manager Sertifikasi</strong><span>Darius Barung Galugu, S.Pd.</span></div>
+          <div><strong>Manager Administrasi</strong><span>Kabul Rachmad, S.Pd.</span></div>
+          <div><strong>Komite Skema</strong><span>Tim TSM</span></div>
         </div>
       </div>
     </div>
@@ -137,24 +259,24 @@
     </div>
   </div>
 </section>
-<section class="section">
+<section class="section services-section" aria-labelledby="services-title">
   <div class="container">
-    <div class="section-head" style="align-items:center">
+    <div class="section-head services-head">
       <div>
-        <div class="kicker" style="color:#2c7a80">Our services</div>
-        <h2 style="max-width:520px">Panduan Sertifikasi untuk Setiap Tahap Anda.</h2>
+        <div class="kicker">LAYANAN SERTIFIKASI</div>
+        <h2 id="services-title">Panduan kompetensi dari persiapan hingga sertifikasi.</h2>
       </div>
-      <div style="display:flex;align-items:center;gap:36px">
-        <p style="max-width:360px;margin:0">Temukan layanan mulai dari persiapan berkas, pemilihan skema, pelaksanaan asesmen, hingga pelacakan sertifikat kompetensi.</p>
-        <a class="section-link" href="{{ route('layanan') }}">Lihat semua layanan <i data-lucide="arrow-right" width="13"></i></a>
+      <div class="services-intro">
+        <p>Temukan informasi skema, persyaratan, asesmen, dan layanan sertifikasi LSP-P1.</p>
+        <a class="section-link" href="{{ route('layanan') }}">Jelajahi layanan <i data-lucide="arrow-right" width="15"></i></a>
       </div>
     </div>
     <div class="feature-grid">
-      <a class="feature" href="{{ route('skema') }}"><div class="feature-icon"><i data-lucide="clipboard-list" width="20"></i></div><h3>Skema &<br>TUK</h3><p>Skema TSM, unit kompetensi, dan lokasi uji.</p><i class="feature-arrow" data-lucide="arrow-right" width="14"></i></a>
-      <a class="feature" href="{{ route('alur') }}"><div class="feature-icon"><i data-lucide="shield-check" width="20"></i></div><h3>Persyaratan<br>Asesmen</h3><p>Berkas wajib dan proses asesmen objektif.</p><i class="feature-arrow" data-lucide="arrow-right" width="14"></i></a>
-      <a class="feature" href="{{ route('layanan') }}#pendaftaran"><div class="feature-icon"><i data-lucide="file-plus-2" width="20"></i></div><h3>Pendaftaran<br>UJK</h3><p>Ajukan permohonan sertifikasi secara digital.</p><i class="feature-arrow" data-lucide="arrow-right" width="14"></i></a>
-      <a class="feature" href="{{ route('layanan') }}#jadwal"><div class="feature-icon"><i data-lucide="calendar-days" width="20"></i></div><h3>Jadwal &<br>Unduhan</h3><p>Pantau jadwal dan unduh formulir resmi.</p><i class="feature-arrow" data-lucide="arrow-right" width="14"></i></a>
-      <a class="feature" href="{{ route('layanan') }}#cek-status"><div class="feature-icon"><i data-lucide="search-check" width="20"></i></div><h3>Cek Status<br>Asesi</h3><p>Lacak berkas, hasil, dan sertifikat kompetensi.</p><i class="feature-arrow" data-lucide="arrow-right" width="14"></i></a>
+      <a class="feature" href="{{ route('skema') }}"><span class="feature-index" aria-hidden="true">01</span><div class="feature-icon"><i data-lucide="clipboard-list" width="22"></i></div><h3>Skema & TUK</h3><p>Kenali skema Teknik Sepeda Motor, unit kompetensi, dan lokasi uji.</p><i class="feature-arrow" data-lucide="arrow-right" width="16"></i></a>
+      <a class="feature" href="{{ route('alur') }}"><span class="feature-index" aria-hidden="true">02</span><div class="feature-icon"><i data-lucide="shield-check" width="22"></i></div><h3>Persyaratan Asesmen</h3><p>Siapkan berkas dan pahami tahapan asesmen secara transparan.</p><i class="feature-arrow" data-lucide="arrow-right" width="16"></i></a>
+      <a class="feature" href="{{ route('layanan') }}#pendaftaran"><span class="feature-index" aria-hidden="true">03</span><div class="feature-icon"><i data-lucide="file-plus-2" width="22"></i></div><h3>Pendaftaran UJK</h3><p>Ajukan permohonan sertifikasi kompetensi sesuai skema pilihan.</p><i class="feature-arrow" data-lucide="arrow-right" width="16"></i></a>
+      <a class="feature" href="{{ route('layanan') }}#jadwal"><span class="feature-index" aria-hidden="true">04</span><div class="feature-icon"><i data-lucide="calendar-days" width="22"></i></div><h3>Jadwal & Unduhan</h3><p>Temukan informasi jadwal asesmen dan dokumen pendukung.</p><i class="feature-arrow" data-lucide="arrow-right" width="16"></i></a>
+      <a class="feature" href="{{ route('layanan') }}#cek-status"><span class="feature-index" aria-hidden="true">05</span><div class="feature-icon"><i data-lucide="search-check" width="22"></i></div><h3>Pelacakan Sertifikasi</h3><p>Pantau perkembangan berkas dan hasil sertifikasi Anda.</p><i class="feature-arrow" data-lucide="arrow-right" width="16"></i></a>
     </div>
   </div>
 </section>
