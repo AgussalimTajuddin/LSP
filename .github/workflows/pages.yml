@@ -1,0 +1,75 @@
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'app/**'
+      - 'bootstrap/**'
+      - 'config/**'
+      - 'public/**'
+      - 'resources/views/**'
+      - 'routes/**'
+      - 'scripts/export-static-pages.php'
+      - 'composer.json'
+      - 'composer.lock'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: curl, dom, fileinfo, mbstring, pdo_sqlite, sqlite3, xml
+          tools: composer:v2
+
+      - name: Install production dependencies
+        run: composer install --no-dev --no-interaction --prefer-dist --no-progress
+
+      - name: Create temporary application key
+        run: echo "APP_KEY=base64:$(php -r "echo base64_encode(random_bytes(32));")" >> "$GITHUB_ENV"
+
+      - name: Export public pages
+        run: php scripts/export-static-pages.php
+        env:
+          APP_ENV: production
+          APP_DEBUG: 'false'
+          APP_URL: https://static-export.invalid
+          CACHE_STORE: array
+          SESSION_DRIVER: array
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
